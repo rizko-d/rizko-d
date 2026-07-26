@@ -149,12 +149,6 @@ also_interested_in:
   </tr>
 </table>
 
-### 🗂️ Language Breakdown
-
-<p align="center">
-  <img src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs?username=rizko-d&layout=pie&theme=tokyonight&langs_count=10" alt="rizko-d language pie" />
-</p>
-
 ### 📈 Contribution Activity
 
 <p align="center">
