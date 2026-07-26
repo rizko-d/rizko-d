@@ -123,10 +123,6 @@ also_interested_in:
   <a href="mailto:rizkofebry@gmail.com">
     <img align="left" alt="Gmail" width="50" height="50" src="https://github.com/rizko-d/rizko-d/blob/main/assets/gmail.png" />
   </a>
-  <a href="https://www.linkedin.com/in/rizkofebri/" target="__blank">
-    <img align="left" alt="Linkedin" width="50" height="50" src="https://github.com/rizko-d/rizko-d/blob/main/assets/linkedin.png" />
-    <br><br><br>
-  </a>
   <a href="https://steamcommunity.com/id/rizkofebri/" target="__blank">
     <img align="left" alt="Steam" width="50" height="50" src="https://github.com/rizko-d/rizko-d/blob/main/assets/steam-logo.png" />
   </a>
