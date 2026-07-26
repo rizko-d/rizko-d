@@ -38,6 +38,11 @@ currently_building:
   - Zero-dependency Python CLI pentest tools
   - Sigma rule suites for EDR/SIEM platforms
   - Automated recon & vulnerability assessment pipelines
+
+also_interested_in:
+  - Frontend development (React, Vue, Angular, Tailwind)
+  - Backend development (Node.js, Python, REST APIs, SQL)
+  - Building secure, full-stack web applications
 ```
 
 <br>
@@ -51,6 +56,8 @@ currently_building:
 - ✨ Detection-as-Code (Sigma, YARA, KQL)
 - ✨ Threat Intelligence & CTI Pipelines
 - ✨ Malware Analysis & Reverse Engineering
+
+> 💡 Beyond security, I'm also interested in **frontend & backend development** — building secure, full-stack web applications and blending my security mindset into product engineering.
 
 ### Hobbies
 - ✨ Gaming
@@ -85,7 +92,7 @@ currently_building:
   <img src="https://img.shields.io/badge/-Falco-FFA500?style=flat"/>
 </p>
 
-### Previously worked with
+### Frontend & Backend (also interested in building full-stack)
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/>
@@ -130,8 +137,6 @@ currently_building:
 ## 📊 GitHub Stats
 
 <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50">
-
-### 📊 GitHub Stats
 
 <table align="center">
   <tr>
