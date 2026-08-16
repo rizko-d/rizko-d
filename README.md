@@ -134,6 +134,10 @@ also_interested_in:
 
 <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50">
 
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rizko-d&theme=tokyonight" alt="rizko-d profile details" />
+</p>
+
 <table align="center">
   <tr>
     <td>
