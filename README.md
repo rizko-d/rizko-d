@@ -151,10 +151,6 @@ also_interested_in:
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rizko-d&theme=tokyonight" alt="rizko-d profile details" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rizko-d&theme=tokyonight&hide_border=true&area=true" alt="rizko-d activity graph" width="95%"/>
-</p>
-
 <table align="center">
   <tr>
     <td align="center">
