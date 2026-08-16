@@ -5,7 +5,7 @@
     <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" height="25px">
     , i'm rizko
   </h1>
-  <h3>🔍 Pentest · 🛡️ Blue Team · 🔧 Python Tooling 🔍</h3>
+  <h3> Pentest ·  Blue Team ·  Python Tooling </h3>
   <p>
     <img src="https://komarev.com/ghpvc/?username=rizko-d&label=Profile%20views&color=00e676&style=flat" alt="rizko-d" />
     <a href="https://twitter.com/rqzko" target="blank">
