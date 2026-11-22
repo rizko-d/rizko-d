@@ -137,10 +137,10 @@ also_interested_in:
 <table align="center">
   <tr>
     <td>
-      <img height="180em" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=rizko-d&show_icons=true&theme=tokyonight&locale=en" alt="rizko-d stats" />
+      <img height="180em" src="https://github-stats-extended.vercel.app/api?username=rizko-d&show_icons=true&theme=tokyonight&locale=en" alt="rizko-d stats" />
     </td>
     <td>
-      <img height="180em" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs?username=rizko-d&layout=compact&theme=tokyonight&langs_count=8" alt="rizko-d top langs" />
+      <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rizko-d&layout=compact&theme=tokyonight&langs_count=8" alt="rizko-d top langs" />
     </td>
   </tr>
 </table>
