@@ -17,10 +17,6 @@
 <br>
 
 ```yaml
-name: Rizko Febri Rachmayadi
-located_in: Surabaya, Indonesia
-languages: [Bahasa Indonesia, English]
-
 fields:
   red_team:
     - Penetration Testing (Web & Network)
