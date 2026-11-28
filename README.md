@@ -8,8 +8,6 @@
   <h3> Pentest ·  Blue Team ·  Python Tooling </h3>
   <p>
     <img src="https://komarev.com/ghpvc/?username=rizko-d&label=Profile%20views&color=00e676&style=flat" alt="rizko-d" />
-    <a href="https://twitter.com/rqzko" target="blank">
-      <img src="https://img.shields.io/twitter/follow/rqzko?logo=twitter&style=for-the-badge&color=00e676" alt="rqzko" />
     </a>
   </p>
 </div>
